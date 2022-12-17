@@ -5,8 +5,8 @@ Estado: Insuficiente.
 ### Asistencia ✅ ❌
 - Andres Subero ❌
 - Lucas Franciulli ✅
-- Taibo Nazareno ✅
-- Nicolas Ariel Garcia ❌
+- Taibo Nazareno ❌
+- Nicolas Ariel Garcia ✅
 - Lautaro Ezequiel Barrionuevo ❌
 
 ### Observaciones
