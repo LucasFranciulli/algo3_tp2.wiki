@@ -72,8 +72,7 @@ MB
 
 B --
 
-[Medio] No se cambian las imagenes cuando el edificio esta en construcción
-[Leve] No se muestran los costos que tienen los edificios
+[Medio] No se cambian las imagenes cuando el edificio esta en construcción\
+[Leve] No se muestran los costos que tienen los edificios\
 [Leve] La posición seleccionada siempre cambia solo cuando clickeo los elementos, no los casilleros.
-[]
 
