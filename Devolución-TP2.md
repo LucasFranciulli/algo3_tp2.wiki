@@ -40,7 +40,7 @@ R
     }
 ```
 [Leve] Implementaciones comentadas, es codigo muerto que ensucia.\
-[Leve] Inconsistencias, hay metodos que manejan con true/false (flags) y otros que manejan con excepciones. Al utilizar objeto deberia ser expeciones.
+[Leve] Inconsistencias, hay metodos que manejan con true/false (flags) y otros que manejan con excepciones. Al utilizar objeto deberia ser expeciones.\
 [Medio] Falso polimorfismo. Si bien separaron los estados lo cual es correcto, la clase sigue preguntando por el estado. El edificio deberia entonces dañar a través de su estado, por lo tanto, los estados deberian tener el dañar.
 ```java
     public boolean atacar(Edificio edificio) {
